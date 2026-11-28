@@ -1,0 +1,28 @@
+name: stills
+on: workflow_dispatch
+
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install Playwright + Chromium
+        run: |
+          npm i --no-save playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Pastikan three.js ada
+        run: |
+          if [ ! -f lib/three.module.js ]; then
+            mkdir -p lib /tmp/_three && cd /tmp/_three
+            npm pack three@0.160.0 >/dev/null && tar xzf three-0.160.0.tgz
+            cp package/build/three.module.js "$GITHUB_WORKSPACE/lib/"
+          fi
+      - name: Render frame contoh
+        run: WEB=. node render.mjs stills "30,110,180,260,440,560,640,700,760,820,880,950,1100,1220,1340,1425,1500,1560,1650,1760,1860,1930,2015" 1 0.9
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stills
+          path: stills/
+          retention-days: 3

@@ -1,0 +1,309 @@
+{
+ "duration": 67.395875,
+ "frames30": 2022,
+ "source": "silence-align (cost 3.98)",
+ "segments": [
+  [
+   0.0,
+   2.15397
+  ],
+  [
+   2.43132,
+   3.54331
+  ],
+  [
+   3.66732,
+   4.64624
+  ],
+  [
+   5.14884,
+   6.15689
+  ],
+  [
+   6.81796,
+   7.82848
+  ],
+  [
+   7.97567,
+   11.0391
+  ],
+  [
+   11.6823,
+   12.2097
+  ],
+  [
+   12.3361,
+   15.7576
+  ],
+  [
+   15.9554,
+   17.2451
+  ],
+  [
+   17.8054,
+   19.1912
+  ],
+  [
+   19.6915,
+   21.5085
+  ],
+  [
+   21.7864,
+   23.1293
+  ],
+  [
+   23.2976,
+   24.1523
+  ],
+  [
+   24.6053,
+   25.6013
+  ],
+  [
+   26.1379,
+   26.3989
+  ],
+  [
+   26.5318,
+   27.819
+  ],
+  [
+   28.3117,
+   29.8904
+  ],
+  [
+   30.1647,
+   30.8403
+  ],
+  [
+   30.9678,
+   32.7113
+  ],
+  [
+   32.8358,
+   33.8426
+  ],
+  [
+   34.3168,
+   38.51
+  ],
+  [
+   38.9894,
+   40.4615
+  ],
+  [
+   40.7828,
+   42.5683
+  ],
+  [
+   43.1718,
+   43.9578
+  ],
+  [
+   44.1021,
+   45.826
+  ],
+  [
+   46.3564,
+   48.2122
+  ],
+  [
+   48.691,
+   50.7535
+  ],
+  [
+   51.1325,
+   51.8645
+  ],
+  [
+   52.1797,
+   52.9693
+  ],
+  [
+   53.4756,
+   54.5745
+  ],
+  [
+   54.7901,
+   55.8297
+  ],
+  [
+   56.2795,
+   57.9199
+  ],
+  [
+   58.337,
+   58.4196
+  ],
+  [
+   58.5451,
+   58.7407
+  ],
+  [
+   58.8713,
+   60.4256
+  ],
+  [
+   60.889,
+   61.5718
+  ],
+  [
+   61.7422,
+   62.6055
+  ],
+  [
+   63.0987,
+   63.6898
+  ],
+  [
+   63.819,
+   64.8986
+  ],
+  [
+   65.3212,
+   67.2069
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Tahun seribu sembilan ratus tiga puluh dua,",
+   "s": 0.0,
+   "e": 2.154
+  },
+  {
+   "text": "tentara Australia berperang melawan burung,",
+   "s": 2.431,
+   "e": 4.646
+  },
+  {
+   "text": "dan mereka kalah.",
+   "s": 5.149,
+   "e": 6.157
+  },
+  {
+   "text": "Setelah Perang Dunia,",
+   "s": 6.818,
+   "e": 7.828
+  },
+  {
+   "text": "banyak bekas prajurit menjadi petani gandum di Australia Barat.",
+   "s": 7.976,
+   "e": 11.039
+  },
+  {
+   "text": "Lalu datanglah sekitar dua puluh ribu burung emu yang menginjak-injak dan memakan ladang mereka.",
+   "s": 11.682,
+   "e": 17.245
+  },
+  {
+   "text": "Para petani meminta bantuan.",
+   "s": 17.805,
+   "e": 19.191
+  },
+  {
+   "text": "Pemerintah mengirim tiga tentara,",
+   "s": 19.692,
+   "e": 21.509
+  },
+  {
+   "text": "dua senapan mesin,",
+   "s": 21.786,
+   "e": 23.129
+  },
+  {
+   "text": "dan sepuluh ribu peluru.",
+   "s": 23.298,
+   "e": 24.152
+  },
+  {
+   "text": "Rencananya gampang,",
+   "s": 24.605,
+   "e": 25.601
+  },
+  {
+   "text": "tapi emu tidak mau berbaris.",
+   "s": 26.138,
+   "e": 27.819
+  },
+  {
+   "text": "Setiap kali senapan siap menembak,",
+   "s": 28.312,
+   "e": 29.89
+  },
+  {
+   "text": "kawanan itu pecah menjadi kelompok-kelompok kecil dan kabur ke segala arah.",
+   "s": 30.165,
+   "e": 33.843
+  },
+  {
+   "text": "Burung setinggi manusia itu bisa berlari hampir lima puluh kilometer per jam,",
+   "s": 34.317,
+   "e": 38.51
+  },
+  {
+   "text": "membuat peluru ditembakkan terasa hanya sedikit emu yang jatuh.",
+   "s": 38.989,
+   "e": 42.568
+  },
+  {
+   "text": "Dalam seminggu,",
+   "s": 43.172,
+   "e": 43.958
+  },
+  {
+   "text": "pemerintah menarik pasukan itu pulang.",
+   "s": 44.102,
+   "e": 45.826
+  },
+  {
+   "text": "Koran-koran menertawakan mereka.",
+   "s": 46.356,
+   "e": 48.212
+  },
+  {
+   "text": "Para petani memaksa mencoba sekali lagi,",
+   "s": 48.691,
+   "e": 50.754
+  },
+  {
+   "text": "dan hasilnya tetap mengecewakan.",
+   "s": 51.133,
+   "e": 52.969
+  },
+  {
+   "text": "Sebulan lebih kemudian,",
+   "s": 53.476,
+   "e": 54.575
+  },
+  {
+   "text": "operasi dihentikan.",
+   "s": 54.79,
+   "e": 55.83
+  },
+  {
+   "text": "Hampir seribu emu tertembak,",
+   "s": 56.279,
+   "e": 57.92
+  },
+  {
+   "text": "tapi populasinya nyaris tak berubah.",
+   "s": 58.337,
+   "e": 60.426
+  },
+  {
+   "text": "Para tentara pulang dengan malu.",
+   "s": 60.889,
+   "e": 62.605
+  },
+  {
+   "text": "Para emu kembali makan gandum.",
+   "s": 63.099,
+   "e": 64.899
+  },
+  {
+   "text": "Mereka bahkan tidak tahu sedang berperang",
+   "s": 65.321,
+   "e": 67.207
+  }
+ ]
+}
